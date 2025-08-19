@@ -1,0 +1,26 @@
+ID_Comanda,Nume_Client,Email,Total,Data_Comanda,Probleme_gasite
+100,Andrei,robert@email.com,0,,data lipsa
+101,Luca,test@email.com,,,total lipsa // data lipsa
+102,Alex,,"177,4321221",,email lipsa // data lipsa
+120,Alex,luca@email.com,-25,,id duplicat // total negativ // data lipsa
+104,Ioana,,"234,1898188",2025-07-06,email lipsa // 
+105,Maria,robert@email.com,"258,0421391",10/07/2025,data cu /
+106,Robert,,,,email lipsa// total lipsa// data lipsa
+107,Maria,alex@email,,,email invalid // total lipsa // data lipsa
+108,George,,,,email lipsa// total lipsa// data lipsa
+109,Cristina,maria@,,2025-08-03,email invalid // total lipsa // data lipsa
+110,Andrei,maria@,"213,5278909",2025-08-13,email invalid 
+111,Andrei,luca@email.com,-25,,total negativ //data lipsa
+112,Maria,maria@,-25,,email negativ //  total negativ //data lipsa
+113,Alex,,,,email lipsa // total lipsa // data lipsa
+114,Alex,,0,2025-07-11,email lipsa 
+115,Robert,,,,email lipsa // total lipsa // data lipsa
+116,George,robert@email.com,"254,4270569",18/08/2025,data cu /
+117,Andrei,test@email.com,"76,42394087",,data lipsa
+118,Robert,wrongemail,,02/08/2025,email invalid // total lipsa // data cu /
+119,Alex,cristina@email.ro,-25,24/07/2025,total negativ // data cu /
+120,Robert,maria@,0,2025-08-04,id duplicat // email invalid
+121,Cristina,luca@email.com,,,total lipsa // data lipsa
+122,Alex,maria@,,,email invalid // total lipsa // data lipsa
+123,Diana,cristina@email.ro,,2025-07-20,total lipsa
+124,George,robert@email.com,-25,2025-07-16,total negativ
